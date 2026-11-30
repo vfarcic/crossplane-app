@@ -11,7 +11,7 @@
     "vals@0.51.1",
     "git@2.56.1",
     "kubectl-tree@0.6.0",
-    "nushell@0.116.1",
+    "nushell@0.117.0",
     "upbound@0.40.3",
     "azure-cli@2.93.0",
     "crossplane-cli@2.5.0",

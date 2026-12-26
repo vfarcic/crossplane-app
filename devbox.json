@@ -19,7 +19,7 @@
     "jq@1.8.2",
     "hey@0.1.4",
     "viddy@1.3.1",
-    "awscli2@2.36.31"
+    "awscli2@2.39.4"
   ],
   "shell": {
     "init_hook": [

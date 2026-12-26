@@ -13,7 +13,7 @@
     "kubectl-tree@0.6.0",
     "nushell@0.117.0",
     "upbound@0.56.0",
-    "azure-cli@2.93.0",
+    "azure-cli@2.94.1",
     "crossplane-cli@2.5.1",
     "upcloud-cli@3.37.0",
     "jq@1.8.2",
